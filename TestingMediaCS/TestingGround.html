@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trying Something New</title>
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            line-height: 1.8;
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(120deg, #9884d4, #6691e0, #98ec67);
+            background-size: 300% 300%;
+            animation: gradientShift 20s ease-in-out infinite;
+            color: #333;
+            overflow: hidden;
+        }
+
+        @keyframes gradientShift {
+            0% {
+                background-position: 0% 50%;
+                background-size: 300% 300%;
+            }
+
+            25% {
+                background-position: 50% 100%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            75% {
+                background-position: 50% 0%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        .box {
+            background: rgba(255, 255, 255, 0.85);
+            border: 2px solid #b59ff5;
+            border-radius: 20px;
+            padding: 35px 45px;
+            max-width: 700px;
+            box-shadow: 0 0 40px rgba(181, 159, 245, 0.5);
+            backdrop-filter: blur(8px);
+            text-align: center;
+            animation: float 6s ease-in-out infinite, glowPulse 10s ease-in-out infinite;
+            z-index: 1;
+        }
+
+        @keyframes float {
+
+            0%,
+            100% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-14px);
+            }
+        }
+
+        @keyframes glowPulse {
+
+            0%,
+            100% {
+                box-shadow:
+                    0 0 25px rgba(181, 159, 245, 0.6),
+                    0 0 60px rgba(181, 159, 245, 0.4),
+                    0 0 100px rgba(181, 159, 245, 0.2);
+            }
+
+            50% {
+                box-shadow:
+                    0 0 35px rgba(181, 159, 245, 0.8),
+                    0 0 80px rgba(181, 159, 245, 0.5),
+                    0 0 130px rgba(181, 159, 245, 0.3);
+            }
+        }
+
+        h1 {
+            font-size: 28px;
+            color: #5a3ec8;
+            margin-bottom: 15px;
+        }
+
+        .box p {
+            font-size: 18px;
+            margin: 18px 0;
+            color: #444;
+        }
+
+        .highlight {
+            background: linear-gradient(90deg, #98f0da, #8245d1, #6ed0fd);
+            background-size: 200% 200%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 600;
+            text-shadow: 0 0 10px rgba(173, 133, 255, 0.5);
+            animation: shine 6s ease-in-out infinite;
+        }
+
+        @keyframes shine {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            75%{
+                background-position: 100% 0%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <h1 class="highlight">Trying Something New</h1>
+
+        <p><span class="highlight">Trying something new</span> can cost a lot of energy and motivation.</p>
+
+        <p>
+            This is why many people, me included, try to stick to what they already know.
+            But while it can be scary, trying new things is what has kept humanity alive for so long.
+            Think about it: what if nobody thought to try building a house? We would still be nomads,
+            living in caves or tents. What if nobody tried lighting a fire in fear of its flame?
+            What if nobody tried to figure out electricity in fear of being hurt?
+        </p>
+
+        <p>
+            You see, if we never tried anything, the world wouldn't be the same.
+            And what's life without a little risk? Wouldn't it be boring to stick to the same routine,
+            all day, every day, just because it feels safe? Because it feels frightening to leave it behind?
+        </p>
+
+        <p>
+            Leaving doesn't have to be painful. It can be <span class="highlight">freeing, empowering, healing</span>
+            even.
+            It can give you the room to breathe again. To turn to a new page in the story of your life.
+            So take the risk. Chances are, it's worth it.
+        </p>
+    </div>
+</body>
+
+</html>
